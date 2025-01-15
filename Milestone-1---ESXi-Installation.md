@@ -2,6 +2,15 @@
 
 Access SuperMicro through iKVM - IP Address: 192.168.3.152
 
+Select F2 to change network settings, my host is now 192.168.3.202. Once this is set, select Y to update network settings. 202 is the IP address to access VMware.
+![image](https://github.com/user-attachments/assets/a5181bc9-ccdc-4308-b914-5e35f21fe15f)
+
+
+# Creating New Virtual Machines
+Click on 'Create/Register VM' and go through the GUI for creating new VMs.
+![image](https://github.com/user-attachments/assets/095c2ea2-942c-465e-a0f2-4a36b975111c)
+
+
 
 
 
