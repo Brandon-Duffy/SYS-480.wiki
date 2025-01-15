@@ -6,6 +6,14 @@ Select F2 to change network settings, my host is now 192.168.3.202. Once this is
 ![image](https://github.com/user-attachments/assets/a5181bc9-ccdc-4308-b914-5e35f21fe15f)
 
 
+# Datastores
+Done by selecting 'New Datastore' and run through the simple GUI. Only needed if you have a second drive on the Super Micro which mine does.
+![image](https://github.com/user-attachments/assets/b17cc3ed-6c19-43a2-9397-eff2d4060e28)
+
+
+
+
+
 # Creating New Virtual Machines
 Click on 'Create/Register VM' and go through the GUI for creating new VMs.
 ![image](https://github.com/user-attachments/assets/095c2ea2-942c-465e-a0f2-4a36b975111c)
