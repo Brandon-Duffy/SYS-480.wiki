@@ -13,12 +13,18 @@ Done by selecting 'New Datastore' and run through the simple GUI. Only needed if
 I downloaded ISOs for Vyos and Xubuntu from their official websites and uploaded them to datastore2:
 ![image](https://github.com/user-attachments/assets/b0060d03-2a06-4217-a3a6-f493ac2e7f5a)
 
+# Networking
+Create a virtual switch, go to networking tab and add standard virtual switch. Named '480-WAN' and removed the uplink:
+![image](https://github.com/user-attachments/assets/e3c72843-5233-4dfe-b7e5-c1a29a0e8f61)
 
+Then add port group:
+![image](https://github.com/user-attachments/assets/b8925b2d-29b3-4daf-a361-85a4ecaa6e02)
 
 
 # Creating New Virtual Machines
 Click on 'Create/Register VM' and go through the GUI for creating new VMs.
 ![image](https://github.com/user-attachments/assets/095c2ea2-942c-465e-a0f2-4a36b975111c)
+
 
 
 
