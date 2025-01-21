@@ -10,6 +10,8 @@ Select F2 to change network settings, my host is now 192.168.3.202. Once this is
 Done by selecting 'New Datastore' and run through the simple GUI. Only needed if you have a second drive on the Super Micro which mine does.
 ![image](https://github.com/user-attachments/assets/b17cc3ed-6c19-43a2-9397-eff2d4060e28)
 
+I downloaded ISOs for Vyos and Xubuntu from their official websites and uploaded them to datastore2:
+![image](https://github.com/user-attachments/assets/b0060d03-2a06-4217-a3a6-f493ac2e7f5a)
 
 
 
