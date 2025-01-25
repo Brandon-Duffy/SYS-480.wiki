@@ -102,3 +102,7 @@ Xubuntu network settings:
 * Browse to or curl champlain.edu
 
 * At the end of video, show a walk through of the wiki content created in support of this milestone to include detailed configuration and build steps to include links to any configuration file generated, and a chronological diary of events by day that indicate things accomplished.
+
+
+
+[Milestone Video](https://drive.google.com/file/d/1bmq0zfPKV_tDaDT6rVQzeQqMyy3QOgW7/view?usp=drive_link)
