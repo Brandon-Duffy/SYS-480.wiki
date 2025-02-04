@@ -20,3 +20,20 @@ Select 9: change timezone to eastern
 Select 6: Install updates - ALL. This will take multiple reboots. (Potentially up to an hour)
 
 
+Once complete, install VMware tools by right-clicking on the host console -> Guest OS -> Install VMware Tools.
+
+# Sysprep script
+
+PShell = "wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 > windows-prep.ps1"
+
+Run each line individually, in order. 
+
+![image](https://github.com/user-attachments/assets/5a43d2e2-a49a-40db-9807-4e29677362a4)
+
+Once at highlighted command, pause, and reboot system. Once up, enter the rest of the commands. The system will be rebooted and audit mode will not auto start, meaning sysprep has completed.
+
+Shutdown and remove the CD/ISO from the VM in Vm settings in ESXi, power it off, then make a snapshot named 'Base'
+
+
+
+
