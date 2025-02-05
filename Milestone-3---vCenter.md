@@ -34,5 +34,12 @@
 
 ![image](https://github.com/user-attachments/assets/17a362bb-3b22-44b1-8ea5-0220405f2046)
 
+* After hitting Finish, will take some time to install
+
+![image](https://github.com/user-attachments/assets/34bc1740-463a-4e85-92ee-d82623694c00)
+
+* Start Stage 2 Installation
+
+![image](https://github.com/user-attachments/assets/cfce48e3-1e79-4040-a9f9-14c35e6f2307)
 
 
