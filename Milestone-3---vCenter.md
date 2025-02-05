@@ -42,4 +42,28 @@
 
 ![image](https://github.com/user-attachments/assets/cfce48e3-1e79-4040-a9f9-14c35e6f2307)
 
+* vCenter Server Configuration, add NTP Server:
+
+![image](https://github.com/user-attachments/assets/21602e2a-b589-4621-965d-bbb45e4d50f6)
+
+* SSO Configuration - create SSO password
+
+![image](https://github.com/user-attachments/assets/dc57ce90-ceaf-4754-93c1-9b23c6860404)
+
+* Uncheck "CEIP" box, next
+
+![image](https://github.com/user-attachments/assets/ad1f3f5e-6f99-4b08-8be2-3f9b643d7e7a)
+
+* Then hit Finish to finish the install, This will take some time to complete.
+
+![image](https://github.com/user-attachments/assets/b1b6221a-b609-4235-9c03-fdacc2702d70)
+
+* Stage 2 Complete
+
+![image](https://github.com/user-attachments/assets/71d51d70-e93d-4f63-b207-b3a9ac8dbb9e)
+
+* Now I can access vCenter through "vcenter.brandon.local"
+
+![image](https://github.com/user-attachments/assets/a4c8639f-10b4-4209-886a-f6ac1549b6b7)
+
 
