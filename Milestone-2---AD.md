@@ -66,5 +66,24 @@ Create A and PTR records for "vcenter.brandon.local", 480-WAN as 10.0.17.2, xubu
 
 ![image](https://github.com/user-attachments/assets/529cc653-247a-480c-b55d-1bb6d1f80b23)
 
-I mistakenly added the 10.0.17.2 address to dc1-brandon, had to delete the created record via 
-"Remove-DnsServerResourceRecord -ZoneName "17.0.10.in-addr.arpa" -Name "2" -RecordType PTR -Force"
+I mistakenly added the 10.0.17.2 address to dc1-brandon, had reset VM.
+![image](https://github.com/user-attachments/assets/26b3aab1-fd10-4b14-9027-7a23aed2035a)
+
+
+Create Domain Admin Account:
+
+![image](https://github.com/user-attachments/assets/bd043eb6-5a9c-4fbd-8250-ce7c5ad0dfcb)
+
+Enable Remote Desktop Via PowerShell:
+
+![image](https://github.com/user-attachments/assets/48140559-3eaa-4fbb-898d-d93ee7b74889)
+
+Install DHCP Services:
+
+![image](https://github.com/user-attachments/assets/4506e12e-36ae-4848-80fb-a41a5c470673)
+
+Create DHCP Scope from 10.0.17.101-150, router 10.0.17.2, DNS server 10.0.17.4:
+
+![image](https://github.com/user-attachments/assets/e44bfd76-3257-44d4-8a29-e203b6b0e70a)
+
+
