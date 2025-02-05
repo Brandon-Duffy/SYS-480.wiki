@@ -9,5 +9,30 @@
 
 # Install vCenter Server
 
-* asd
+* On introduction page of installer UI, hit "install", then next, then accept user license agreement. 
+
+* vCenter Server Deployment Target page:
+![image](https://github.com/user-attachments/assets/02a28feb-207e-44f0-a4c6-15e3ff1ed779)
+
+* Accept Certificate -> Next
+
+#
+
+* Set up vCenter Server VM
+
+![image](https://github.com/user-attachments/assets/a0d405e9-9c2a-4fb3-9f52-034f25e9b25b)
+
+* Keep Deployment Size defaults
+
+![image](https://github.com/user-attachments/assets/bd44fca3-40e2-4d12-8345-adf56be4e07b)
+
+* Select Datastore, select largest drive, and enable thin provision
+
+![image](https://github.com/user-attachments/assets/3b0dd0b2-e2e2-4954-a9fa-d8365f5e7e86)
+
+* Configure Network Settings
+
+![image](https://github.com/user-attachments/assets/17a362bb-3b22-44b1-8ea5-0220405f2046)
+
+
 
