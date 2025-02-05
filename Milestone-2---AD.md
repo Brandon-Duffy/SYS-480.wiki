@@ -36,4 +36,26 @@ Shutdown and remove the CD/ISO from the VM in Vm settings in ESXi, power it off,
 
 
 
+# Configure AD from Xubuntu-WAN SSH into Administrator AD Account
+
+Change DC1 Network settings to:
+IPv4 - 10.0.17.4/24
+Gateway - 10.0.17.2
+
+Then SSH from Xubuntu
+
+# AD Configuration Documentation
+
+Change computer name to "dc1-brandon"
+
+![image](https://github.com/user-attachments/assets/4cbdeb24-0d91-4615-ae62-7ad23eb69190)
+
+Install AD-Domain-Services
+
+![image](https://github.com/user-attachments/assets/9474b7b9-5578-4ffb-b623-4e3718473b6f)
+
+Create ADDS Forest
+
+![image](https://github.com/user-attachments/assets/8b4671ad-3d61-4e4a-b47d-90d8ca823208)
+
 
