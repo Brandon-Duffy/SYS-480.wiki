@@ -58,4 +58,13 @@ Create ADDS Forest
 
 ![image](https://github.com/user-attachments/assets/8b4671ad-3d61-4e4a-b47d-90d8ca823208)
 
+Add DNS primary zone and then install DNS feature to include management tools. VM will take some time to restart.
 
+![image](https://github.com/user-attachments/assets/2ff2db49-30b0-4e05-bc18-7b0461f3f027)
+
+Create A and PTR records for "vcenter.brandon.local", 480-WAN as 10.0.17.2, xubuntu-wan at 10.0.17.100, dc1 (only PTR record) at 10.0.17.4
+
+![image](https://github.com/user-attachments/assets/529cc653-247a-480c-b55d-1bb6d1f80b23)
+
+I mistakenly added the 10.0.17.2 address to dc1-brandon, had to delete the created record via 
+"Remove-DnsServerResourceRecord -ZoneName "17.0.10.in-addr.arpa" -Name "2" -RecordType PTR -Force"
