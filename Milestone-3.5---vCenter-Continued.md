@@ -58,7 +58,24 @@
 
 ![image](https://github.com/user-attachments/assets/6bd909ed-684f-4e10-922e-408b27e0dbc5)
 
-* Reboot vCenter Server
+* Reboot vCenter Server. After reboot, I am connected.
+
+![image](https://github.com/user-attachments/assets/406a93f2-bdb0-4643-8798-139348fc1cf3)
+
+# Add Domain Admin to vCenter Admin group
+
+* On the same tab, select Identity Sources -> Add
+
+![image](https://github.com/user-attachments/assets/f8f916de-7f96-4075-9f69-e285a0659c64)
+
+* Change domain to Windows domain, brandon.local, and add Administrator, vsphere-ui-X, and Domain Admins.
+
+![image](https://github.com/user-attachments/assets/4fb1a284-bd33-4ba9-a5cd-b245f65acbb8)
+
+* When that is done, test by signing into vSphere with the domain account.
+
+
+
 
 
 
