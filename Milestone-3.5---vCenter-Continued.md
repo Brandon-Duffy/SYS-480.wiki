@@ -74,6 +74,7 @@
 
 * When that is done, test by signing into vSphere with the domain account.
 
+![image](https://github.com/user-attachments/assets/67bab71c-4afa-4f7b-bee5-b24928a6249d)
 
 
 
