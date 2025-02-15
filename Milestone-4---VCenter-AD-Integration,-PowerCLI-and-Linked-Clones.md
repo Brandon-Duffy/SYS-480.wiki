@@ -20,6 +20,9 @@
 
 ![image](https://github.com/user-attachments/assets/bfc7d8e8-7af9-4b1b-be06-763a97fc0e01)
 
+![image](https://github.com/user-attachments/assets/5bd956f9-66bb-4f91-b6d7-0cf894e0f59d)
+
+
 * Above image is the Green Mountain Cyber commands. For the deliverable, we need to create a script that does what I just did using VS Code.
 
 
