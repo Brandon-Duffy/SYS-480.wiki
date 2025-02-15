@@ -26,3 +26,8 @@
 * Above image is the Green Mountain Cyber commands. For the deliverable, we need to create a script that does what I just did using VS Code.
 
 
+# Proof of script working:
+
+![image](https://github.com/user-attachments/assets/4588d66f-74d8-4d85-be2a-1fec8dedd2d0)
+
+
