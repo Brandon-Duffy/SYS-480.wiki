@@ -7,3 +7,5 @@
 [[Milestone 3.5 - vCenter Continued]]
 
 [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
+
+[[Milestone 5 - 480.psm1]]
