@@ -9,3 +9,5 @@
 [[Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones]]
 
 [[Milestone 5 - 480.psm1]]
+
+[[Milestone 6 - Blue Network]]
