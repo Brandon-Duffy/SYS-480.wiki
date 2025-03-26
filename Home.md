@@ -12,4 +12,4 @@
 
 [[Milestone 6 - Blue Network]]
 
-[[Milstone 7 - Deploying and Post Provisioning of BlueX Linux Servers]]
+[[Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers]]
