@@ -35,4 +35,16 @@
 
 * Same as above, download then upload to datastore2. Created a new VM from that ISO, used the previously mentioned script on the base VM and then created a snapshot to then clone it. 
 
+* With that new VM, i cloned it to create ubuntu1/2
+
+![image](https://github.com/user-attachments/assets/c2c02d06-9f20-452f-894a-8de4153f2521)
+
+* Changed Rocky+Ubuntu hostnames to match VM names
+
+# Set the networks of new VMs to BLUE-LAN-NW
+
+* Used Set-Network function to set all new VMs to BLUE-LAN-FW: (Only one image, but all done through function)
+
+![image](https://github.com/user-attachments/assets/fa29d37c-c5eb-476d-8d6e-c7968ad9b5ce)
+
 
