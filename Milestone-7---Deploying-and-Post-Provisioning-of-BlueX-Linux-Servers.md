@@ -75,11 +75,13 @@ For some reason, when I initially created my Ubuntu hosts, they both held the sa
 * Ubuntu1:
 ![image](https://github.com/user-attachments/assets/6d5e9d99-bbfc-4d2c-b925-8100f538b055)
 ![image](https://github.com/user-attachments/assets/75ec48b0-4ff1-4079-944b-ee58c2f1104f)
+![image](https://github.com/user-attachments/assets/1804d9d8-52d4-4985-b733-79366d0f79fa)
 
 
 * Ubuntu2:
 ![image](https://github.com/user-attachments/assets/da55a7ed-07f1-4260-99a4-7ed79a258269)
 ![image](https://github.com/user-attachments/assets/12bc90c8-9c06-481f-a4b6-7581e072c286)
+![image](https://github.com/user-attachments/assets/637047a8-f8ab-49ff-9613-de2fd2018fd5)
 
 
 
