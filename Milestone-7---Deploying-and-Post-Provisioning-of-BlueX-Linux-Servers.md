@@ -48,3 +48,41 @@
 ![image](https://github.com/user-attachments/assets/fa29d37c-c5eb-476d-8d6e-c7968ad9b5ce)
 
 
+* Post Rocky Playbook
+
+![image](https://github.com/user-attachments/assets/fe5ab360-fc63-4b56-9592-7a0768d77eb1)
+
+![image](https://github.com/user-attachments/assets/b75c7939-cc18-4b6c-9cf4-0841872692e5)
+
+* Running Post deployment playbook against Ubuntu1/2
+![image](https://github.com/user-attachments/assets/d6ecd380-d63c-41c1-8059-11b5052ca217)
+
+![image](https://github.com/user-attachments/assets/34fa0bb4-0b7e-4004-ba1d-3cc7bc750ba8)
+
+For some reason, when I initially created my Ubuntu hosts, they both held the same IP. The hostname was also changed on ubuntu1 to ubuntu2. After rebooting both, the original ubuntu1 was set to the ubuntu2 IP of 10.0.5.31:
+
+![image](https://github.com/user-attachments/assets/eb447884-f97b-45b0-bdc2-ba3497607c8a)
+
+
+* I've reverted snapshots, and ran the playbook again against ubuntu1 only, leaving ubuntu2 powered off:
+
+![image](https://github.com/user-attachments/assets/c39279ce-56f5-4082-b219-4c478e4ed6f4)
+
+![image](https://github.com/user-attachments/assets/b359e24f-f796-4935-ac55-af8b918f8695)
+
+* Fix is to run the playbook against the specific host
+
+* Ubuntu1:
+![image](https://github.com/user-attachments/assets/6d5e9d99-bbfc-4d2c-b925-8100f538b055)
+![image](https://github.com/user-attachments/assets/75ec48b0-4ff1-4079-944b-ee58c2f1104f)
+
+
+* Ubuntu2:
+![image](https://github.com/user-attachments/assets/da55a7ed-07f1-4260-99a4-7ed79a258269)
+![image](https://github.com/user-attachments/assets/12bc90c8-9c06-481f-a4b6-7581e072c286)
+
+
+
+
+
+
