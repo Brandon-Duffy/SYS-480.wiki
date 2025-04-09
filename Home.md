@@ -13,3 +13,5 @@
 [[Milestone 6 - Blue Network]]
 
 [[Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers]]
+
+[[Milestone 9 - Blue1.local]]
